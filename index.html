@@ -54,17 +54,17 @@ p,li,summary,dd{text-wrap:pretty}
 .h-side .eyebrow::before{content:"";display:inline-block;width:24px;height:2px;background:currentColor;vertical-align:middle;margin:0 8px 3px 0}
 .small{font-size:var(--fs-xs);color:var(--ink2);margin-top:16px}
 .dark{background:var(--ink);color:#fff}
-.dark .eyebrow{color:var(--accent)}
+.dark .eyebrow{color:var(--brandPale)}
 .dark .sub{color:rgba(255,255,255,.8)}
 .sec-grid{display:grid;gap:32px}
 
 /* ヘッダー */
 .hd{position:absolute;inset:0 0 auto;z-index:6;background:linear-gradient(180deg,rgba(8,20,17,.62),rgba(8,20,17,0));display:flex;align-items:center;justify-content:space-between;gap:8px;padding:16px}
 .logo{display:flex;min-height:44px;gap:8px;align-items:center;font:700 var(--fs-s)/1 var(--head);color:#fff;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
-.logo i{flex:none;width:28px;height:28px;border-radius:var(--r-s);background:var(--accent);display:grid;place-items:center}
+.logo i{flex:none;width:28px;height:28px;border-radius:var(--r-s);background:#fff;display:grid;place-items:center}
 .logo small{font-size:var(--fs-xs);opacity:.9;font-weight:500;letter-spacing:0}
-.mini{flex:none;font:700 var(--fs-xs)/1 var(--head);color:var(--accentInk);background:var(--accent);padding:0 16px;height:44px;display:inline-flex;align-items:center;border-radius:999px;text-decoration:none;white-space:nowrap}
-.mini:hover{filter:brightness(1.06)}
+.mini{flex:none;font:700 var(--fs-xs)/1 var(--head);color:#fff;background:rgba(8,20,17,.35);border:1.5px solid rgba(255,255,255,.8);padding:0 16px;height:44px;display:inline-flex;align-items:center;border-radius:999px;text-decoration:none;white-space:nowrap}
+.mini:hover{background:rgba(255,255,255,.14)}
 @media (max-width:374px){.logo small{display:none}}
 
 /* 最初の画面（スマホ：写真の下端に手順書の見本をかける） */
@@ -82,7 +82,7 @@ p,li,summary,dd{text-wrap:pretty}
 .mock-bar span{opacity:.85;font-size:.9em}
 .mstep{display:flex;gap:8px;align-items:flex-start;padding:8px;border-top:1px solid #f0eee8}
 .mstep>span:last-child{min-width:0}
-.mn{flex:none;width:1.8em;height:1.8em;border-radius:50%;background:var(--accent);color:var(--accentInk);font-weight:700;display:grid;place-items:center;font-size:.9em}
+.mn{flex:none;width:1.8em;height:1.8em;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;display:grid;place-items:center;font-size:.9em}
 .mph{flex:none;width:4em;height:3.1em;border-radius:var(--r-s);background:url(assets/hero-sp.jpg) center/420% auto no-repeat}
 .mwarn{margin:4px 8px 8px;padding:4px 8px;border-radius:var(--r-s);background:#fff4d1;line-height:1.4}
 .hero-body{position:relative;z-index:2;padding:32px 20px 48px;color:#fff}
@@ -91,7 +91,7 @@ p,li,summary,dd{text-wrap:pretty}
 @media (max-width:719px){.phone .mstep>span:last-child{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}.phone .mock-lang,.phone .mstep:nth-child(n+2),.phone .mwarn{display:none}}
 .tags>span{font-size:var(--fs-xs);font-weight:700;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:2px 12px;line-height:1.6}
 .hero h1{font-weight:900;font-size:clamp(28px,9.4vw,56px);line-height:1.25;letter-spacing:0;margin:0 0 16px}
-.hl{color:var(--accent)}
+.hl{color:#fff;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:.1em;text-underline-offset:.14em;text-decoration-skip-ink:none}
 .lead{color:rgba(255,255,255,.88);font-size:var(--fs-s);line-height:1.8;margin:0 0 24px;max-width:32em}
 .cta{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:440px;min-height:64px;border-radius:var(--r);background:var(--accent);color:var(--accentInk);font:900 var(--fs-m)/1.2 var(--head);letter-spacing:.04em;text-decoration:none;box-shadow:0 6px 0 var(--accentSh);transition:transform .12s,box-shadow .12s,filter .12s}
 .cta small{font:700 var(--fs-xs)/1 var(--sans);opacity:.85;letter-spacing:0}
@@ -123,7 +123,7 @@ p,li,summary,dd{text-wrap:pretty}
 .shutter{position:absolute;z-index:2;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;border:4px solid #fff;background:rgba(255,255,255,.3)}
 .ui-voice{background:var(--brand);justify-content:center;gap:16px}
 .wave{display:flex;align-items:center;gap:4px;height:72px}
-.wave i{display:block;width:6px;border-radius:3px;background:var(--accent)}
+.wave i{display:block;width:6px;border-radius:3px;background:#fff}
 .ui-doc{background:#fff;color:var(--ink);border:1px solid var(--line);gap:8px;justify-content:flex-start}
 .ui-doc b{font:700 var(--fs-s)/1.4 var(--head)}
 .dl{display:flex;gap:8px;align-items:center;font-size:var(--fs-xs)}
@@ -149,8 +149,8 @@ p,li,summary,dd{text-wrap:pretty}
 /* できること：大事な2つを大きく、残りは一覧 */
 .fbig{list-style:none;display:grid;gap:16px;margin-top:32px}
 .fbig li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:24px}
-.fi{width:56px;height:56px;border-radius:50%;background:var(--accent);display:grid;place-items:center;margin-bottom:16px}
-.fbig h3{font-size:var(--fs-l);margin-bottom:8px;color:var(--accent)}
+.fi{width:56px;height:56px;border-radius:50%;background:var(--brand);display:grid;place-items:center;margin-bottom:16px}
+.fbig h3{font-size:var(--fs-l);margin-bottom:8px;color:#fff}
 .fbig p{color:rgba(255,255,255,.85)}
 .flist{list-style:none;display:grid;margin-top:32px;border-top:1px solid rgba(255,255,255,.18)}
 .flist li{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.18)}
@@ -162,7 +162,7 @@ p,li,summary,dd{text-wrap:pretty}
 .who-grid{display:grid;gap:32px}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
 .chips li{font:700 var(--fs-xs)/1 var(--head);padding:12px 16px;border-radius:999px;background:var(--brandPale);color:var(--brand)}
-.callout{border-top:4px solid var(--accent);background:#fff;padding:24px;border-radius:0 0 var(--r) var(--r);box-shadow:0 12px 32px rgba(16,32,28,.06)}
+.callout{border-top:4px solid var(--brand);background:#fff;padding:24px;border-radius:0 0 var(--r) var(--r);box-shadow:0 12px 32px rgba(16,32,28,.06)}
 .callout h3{font-size:var(--fs-l);line-height:1.5;margin-bottom:8px}
 .callout p{color:var(--ink2)}
 
@@ -172,7 +172,7 @@ p,li,summary,dd{text-wrap:pretty}
 .plan{border-top:2px solid var(--ink);padding:24px 0}
 .plan.featured{background:var(--ink);color:#fff;border:0;border-radius:var(--r);padding:32px 24px;box-shadow:0 24px 48px rgba(16,32,28,.18)}
 .plan h3{font-size:var(--fs-m)}
-.plan.featured h3{color:var(--accent)}
+.plan.featured h3{color:#fff}
 .price{margin:8px 0 16px;font-size:var(--fs-xs);color:var(--ink2)}
 .price b{font:900 var(--fs-2xl)/1 var(--head);color:var(--ink);margin-right:4px;font-variant-numeric:tabular-nums}
 .featured .price{color:rgba(255,255,255,.8)}
@@ -180,7 +180,7 @@ p,li,summary,dd{text-wrap:pretty}
 .plan ul{list-style:none}
 .plan li{padding:8px 0 8px 28px;position:relative}
 .plan li::before{content:"";position:absolute;left:4px;top:15px;width:10px;height:6px;border:solid var(--brand);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
-.featured li::before{border-color:var(--accent)}
+.featured li::before{border-color:var(--brandPale)}
 .pnotes{margin-top:24px}
 .pnotes p{font-size:var(--fs-xs);color:var(--ink2)}
 
@@ -217,7 +217,7 @@ p,li,summary,dd{text-wrap:pretty}
 .entry h2{color:#fff}
 .points{list-style:none;display:inline-grid;gap:8px;margin:16px 0 32px;text-align:left}
 .points li{padding-left:24px;position:relative;color:rgba(255,255,255,.88)}
-.points li::before{content:"";position:absolute;left:2px;top:.75em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.points li::before{content:"";position:absolute;left:2px;top:.75em;width:8px;height:8px;border-radius:50%;background:var(--brandPale)}
 .entry .cta{margin:0 auto}
 .formwait{margin-top:16px;color:var(--accent);font-weight:700}
 .privacy{margin:24px auto 0;font-size:var(--fs-xs);color:rgba(255,255,255,.8);max-width:34em}
@@ -288,7 +288,7 @@ p,li,summary,dd{text-wrap:pretty}
 <body>
 <a class="skip" href="#main">本文へ移動</a>
 <header class="hd">
-  <a class="logo" href="#top"><i><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3a2a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></i>撮るだけマニュアル<small>（仮称）</small></a>
+  <a class="logo" href="#top"><i><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10201c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></i>撮るだけマニュアル<small>（仮称）</small></a>
   <a class="mini js-cta" href="#entry" data-pos="header">先行登録</a>
 </header>
 <main id="main">
@@ -346,8 +346,8 @@ p,li,summary,dd{text-wrap:pretty}
 <section class="sec features dark">
   <div class="wrap">
     <div class="sec-head h-plain"><p class="eyebrow">できること（予定）</p><h2><span class="ln">作ったあとも、</span><span class="ln">現場で使える形に。</span></h2><p class="sub">ベータ版でお使いいただく予定の機能です。お客さまの声を聞いて変えることが<span class="nw">あります。</span></p></div>
-    <ul class="fbig"><li><span class="fi"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3a2a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 8"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg></span><h3>3つの言語に訳す</h3><p>やさしい日本語・英語・ベトナム語。読む人が、画面で言語を<span class="nw">選べます。</span></p></li><li><span class="fi"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3a2a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg></span><h3>QR コードで配る</h3><p>現場に QR を貼っておけば、スタッフは自分のスマホで見<span class="nw">られます。</span></p></li></ul>
-    <ul class="flist"><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffc533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5M9 13h6M9 17h6"/></svg><span>貼れる PDF</span></h3><p>A4 の PDF にして、機械の横やバックヤードに<span class="nw">貼れます。</span></p></li><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffc533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg><span>読んだかが分かる</span></h3><p>スタッフが「読みました」を押すと、誰が読んだか一覧で分<span class="nw">かります。</span></p></li><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffc533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg><span>写真に印を描く</span></h3><p>押すボタンに丸や矢印を描いて、迷わない<span class="nw">手順書に。</span></p></li><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffc533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span>写り込みのお知らせ</span></h3><p>人の顔や書類が写っていそうな写真に印を付けます。消すかどうかは、お客さまが<span class="nw">決めます。</span></p></li></ul>
+    <ul class="fbig"><li><span class="fi"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 8"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg></span><h3>3つの言語に訳す</h3><p>やさしい日本語・英語・ベトナム語。読む人が、画面で言語を<span class="nw">選べます。</span></p></li><li><span class="fi"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg></span><h3>QR コードで配る</h3><p>現場に QR を貼っておけば、スタッフは自分のスマホで見<span class="nw">られます。</span></p></li></ul>
+    <ul class="flist"><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e2efe9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5M9 13h6M9 17h6"/></svg><span>貼れる PDF</span></h3><p>A4 の PDF にして、機械の横やバックヤードに<span class="nw">貼れます。</span></p></li><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e2efe9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg><span>読んだかが分かる</span></h3><p>スタッフが「読みました」を押すと、誰が読んだか一覧で分<span class="nw">かります。</span></p></li><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e2efe9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg><span>写真に印を描く</span></h3><p>押すボタンに丸や矢印を描いて、迷わない<span class="nw">手順書に。</span></p></li><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#e2efe9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span>写り込みのお知らせ</span></h3><p>人の顔や書類が写っていそうな写真に印を付けます。消すかどうかは、お客さまが<span class="nw">決めます。</span></p></li></ul>
   </div>
 </section>
 

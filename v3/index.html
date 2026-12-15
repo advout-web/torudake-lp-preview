@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><!-- 検索に出すときは、この1行を消す -->
+<title>撮るだけマニュアル（仮称）｜スマホで撮って、話すだけ。手順書は AI が作ります｜先行登録受付中</title>
+<meta name="description" content="作業をスマホで撮って声で説明すると、AI が写真つきの手順書にまとめます（2027年春にベータ版の予定）。飲食・介護・清掃・工場など、事業者の方向けの先行登録ページです。登録は無料で、申し込み・契約ではありません。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="撮るだけマニュアル（仮称）｜スマホで撮って、話すだけ。手順書は AI が作ります｜先行登録受付中">
+<meta property="og:description" content="作業をスマホで撮って声で説明すると、AI が写真つきの手順書にまとめます（2027年春にベータ版の予定）。飲食・介護・清掃・工場など、事業者の方向けの先行登録ページです。登録は無料で、申し込み・契約ではありません。">
+<meta property="og:image" content="assets/hero.jpg">
+<!-- 公開の URL が決まったら content.json の meta.url に入れる（og:url・canonical・og:image が絶対の URL になる） -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#10201c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23ffc533'/%3E%3Cpath d='M5 9h3l1.5-2.5h5L16 9h3v9H5z' fill='none' stroke='%233a2a00' stroke-width='2'/%3E%3Ccircle cx='12' cy='13.5' r='2.6' fill='none' stroke='%233a2a00' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="assets/hero-sp.jpg" media="(max-width:719px)">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<!-- GA4：content.json の config.GA_ID に測定 ID を入れると、ここにタグが入る -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"株式会社FLCアドバンス","url":"https://flc-advance.com/","address":{"@type":"PostalAddress","postalCode":"525-0072","addressRegion":"滋賀県","addressLocality":"草津市","streetAddress":"笠山3丁目17-43"}}</script>
+<style>
+:root{--ink:#10201c;--ink2:#44524d;--paper:#fbfaf7;--paper2:#f2efe7;--line:#e4e1d8;--brand:#0f5b4c;--brandPale:#e2efe9;--accent:#ffc533;--accentInk:#3a2a00;--accentSh:#c98f00;
+--sans:"Noto Sans JP","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","YuGothic",Meiryo,sans-serif;--head:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","YuGothic",Meiryo,sans-serif;
+--r-s:8px;--r:16px;--fs-xs:14px;--fs-s:16px;--fs-m:18px;--fs-l:22px;--fs-xl:28px;--fs-2xl:40px;--fs-3xl:56px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.85;font-size:var(--fs-s);letter-spacing:.03em;line-break:strict;overflow-wrap:anywhere}
+img{display:block;max-width:100%}
+a{color:inherit;text-underline-offset:.2em}
+::selection{background:var(--accent);color:var(--accentInk)}
+h1,h2,h3{font-family:var(--head);word-break:keep-all;overflow-wrap:anywhere;text-wrap:balance;letter-spacing:.01em}
+h1,h2,h3,.eyebrow,.cta,.mini,.logo,.tabs button,.chips li,.tags span,.pi{font-feature-settings:"palt" 1}
+.ln{display:inline-block}h1 .ln,h2 .ln{display:block}h1 .ln>*,.ln{max-width:100%}
+p,li,summary,dd{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:4px}
+.dark :focus-visible,.hero :focus-visible,.hd :focus-visible,.sticky :focus-visible,.ft :focus-visible{outline-color:var(--accent)}
+.skip{position:absolute;left:16px;top:-80px;z-index:50;background:var(--accent);color:var(--accentInk);font-weight:700;padding:12px 16px;border-radius:var(--r-s);text-decoration:none}
+.skip:focus{top:16px}
+.wrap{max-width:1296px;margin:0 auto;padding:0 20px}
+.narrow{max-width:800px}
+.center{text-align:center}
+.sec{padding:64px 0}
+.sec.big{padding:96px 0}
+
+/* 見出し：3つの見せ方 */
+.eyebrow{font:700 var(--fs-xs)/1.4 var(--head);letter-spacing:.12em;color:var(--brand);margin-bottom:16px}
+.sec h2{font-weight:900;font-size:var(--fs-xl);line-height:1.4;margin-bottom:16px}
+.sub{color:var(--ink2);max-width:36em}
+.h-big{text-align:center;margin-bottom:16px}
+.h-big h2{font-size:clamp(32px,9vw,56px);line-height:1.3;letter-spacing:0}
+.h-big .sub{margin:0 auto}
+.h-side .eyebrow::before{content:"";display:inline-block;width:24px;height:2px;background:currentColor;vertical-align:middle;margin:0 8px 3px 0}
+.small{font-size:var(--fs-xs);color:var(--ink2);margin-top:16px}
+.dark{background:var(--ink);color:#fff}
+.dark .eyebrow{color:var(--accent)}
+.dark .sub{color:rgba(255,255,255,.8)}
+.sec-grid{display:grid;gap:32px}
+
+/* ヘッダー */
+.hd{position:absolute;inset:0 0 auto;z-index:6;background:linear-gradient(180deg,rgba(8,20,17,.62),rgba(8,20,17,0));display:flex;align-items:center;justify-content:space-between;gap:8px;padding:16px}
+.logo{display:flex;min-height:44px;gap:8px;align-items:center;font:700 var(--fs-s)/1 var(--head);color:#fff;letter-spacing:.04em;text-decoration:none;white-space:nowrap}
+.logo i{flex:none;width:28px;height:28px;border-radius:var(--r-s);background:var(--accent);display:grid;place-items:center}
+.logo small{font-size:var(--fs-xs);opacity:.9;font-weight:500;letter-spacing:0}
+.mini{flex:none;font:700 var(--fs-xs)/1 var(--head);color:var(--accentInk);background:var(--accent);padding:0 16px;height:44px;display:inline-flex;align-items:center;border-radius:999px;text-decoration:none;white-space:nowrap}
+.mini:hover{filter:brightness(1.06)}
+@media (max-width:374px){.logo small{display:none}}
+
+/* 最初の画面（スマホ：写真の下端に手順書の見本をかける） */
+.hero{position:relative;background:var(--ink)}
+.hero-photo{position:relative;height:min(40svh,400px)}
+.hero-photo picture,.hero-photo img{width:100%;height:100%}
+.hero-photo img{object-fit:cover;object-position:50% 40%}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,17,0) 45%,var(--ink) 100%)}
+.phone{position:absolute;z-index:3;right:16px;bottom:-24px;width:50%;max-width:216px;max-height:calc(100% - 56px);background:#fff;color:var(--ink);border-radius:24px;border:6px solid #0b1512;box-shadow:0 24px 48px rgba(0,0,0,.35);overflow:hidden;font-size:12px;line-height:1.5;letter-spacing:0}
+.mock-lang{display:flex;gap:4px;padding:8px 8px 8px;flex-wrap:wrap;background:#f6f5f1}
+.mock-lang em{font-style:normal;border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-size:.85em;background:#fff}
+.mock-lang em.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.mock-bar{background:var(--brand);color:#fff;padding:12px 12px 8px}
+.mock-bar b{display:block;font:700 1.15em/1.35 var(--head)}
+.mock-bar span{opacity:.85;font-size:.9em}
+.mstep{display:flex;gap:8px;align-items:flex-start;padding:8px;border-top:1px solid #f0eee8}
+.mstep>span:last-child{min-width:0}
+.mn{flex:none;width:1.8em;height:1.8em;border-radius:50%;background:var(--accent);color:var(--accentInk);font-weight:700;display:grid;place-items:center;font-size:.9em}
+.mph{flex:none;width:4em;height:3.1em;border-radius:var(--r-s);background:url(assets/hero-sp.jpg) center/420% auto no-repeat}
+.mwarn{margin:4px 8px 8px;padding:4px 8px;border-radius:var(--r-s);background:#fff4d1;line-height:1.4}
+.hero-body{position:relative;z-index:2;padding:32px 20px 48px;color:#fff}
+@media (max-width:719px) and (max-height:760px){.hero-photo{height:36svh}}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+@media (max-width:719px){.phone .mstep>span:last-child{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}.phone .mock-lang,.phone .mstep:nth-child(n+2),.phone .mwarn{display:none}}
+.tags>span{font-size:var(--fs-xs);font-weight:700;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:2px 12px;line-height:1.6}
+.hero h1{font-weight:900;font-size:clamp(28px,9.4vw,56px);line-height:1.25;letter-spacing:0;margin:0 0 16px}
+.hl{color:var(--accent)}
+.lead{color:rgba(255,255,255,.88);font-size:var(--fs-s);line-height:1.8;margin:0 0 24px;max-width:32em}
+.cta{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:440px;min-height:64px;border-radius:var(--r);background:var(--accent);color:var(--accentInk);font:900 var(--fs-m)/1.2 var(--head);letter-spacing:.04em;text-decoration:none;box-shadow:0 6px 0 var(--accentSh);transition:transform .12s,box-shadow .12s,filter .12s}
+.cta small{font:700 var(--fs-xs)/1 var(--sans);opacity:.85;letter-spacing:0}
+.cta:hover{filter:brightness(1.05)}
+.cta:active{transform:translateY(4px);box-shadow:0 2px 0 var(--accentSh)}
+.cta-dark{background:var(--ink);color:#fff;box-shadow:0 12px 24px rgba(16,32,28,.28);margin-top:24px}
+.cta-dark:active{transform:translateY(2px);box-shadow:0 4px 12px rgba(16,32,28,.28)}
+.under{margin-top:16px;font-size:var(--fs-xs);color:rgba(255,255,255,.8)}
+.note{margin-top:16px;font-size:var(--fs-xs);color:rgba(255,255,255,.68)}
+
+/* 困りごと：番号を付けず、言葉を大きく */
+.plist{list-style:none;border-top:2px solid var(--ink)}
+.plist li{padding:24px 0;border-bottom:1px solid var(--line)}
+.plist h3{font-size:var(--fs-l);line-height:1.45;margin-bottom:8px}
+.plist p{color:var(--ink2)}
+.closing{font:900 var(--fs-xl)/1.5 var(--head);font-feature-settings:"palt" 1;padding-top:16px}
+
+/* 使い方：文と画面の見本を交互に（ここだけ下から出る動き） */
+.how{background:var(--paper2)}
+.steps{list-style:none;display:grid;gap:48px;margin-top:48px}
+.steps li{display:grid;gap:24px}
+.stn{font:900 var(--fs-3xl)/1 var(--head);color:var(--brand);display:block;margin-bottom:8px;letter-spacing:-.02em}
+.steps h3{font-size:var(--fs-l);margin-bottom:8px}
+.steps p{color:var(--ink2)}
+.ui{position:relative;border-radius:var(--r);background:var(--ink);padding:16px;min-height:220px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;color:#fff}
+.ui-cap{position:relative;z-index:2;align-self:flex-start;color:#fff;font:700 var(--fs-xs)/1.4 var(--head);background:rgba(0,0,0,.6);padding:8px 12px;border-radius:999px}
+.ui-cap.ok{background:var(--brand)}
+.ui-cam .ui-ph{position:absolute;inset:0;background:url(assets/hero.jpg) center/260% auto no-repeat;opacity:.9}
+.shutter{position:absolute;z-index:2;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;border:4px solid #fff;background:rgba(255,255,255,.3)}
+.ui-voice{background:var(--brand);justify-content:center;gap:16px}
+.wave{display:flex;align-items:center;gap:4px;height:72px}
+.wave i{display:block;width:6px;border-radius:3px;background:var(--accent)}
+.ui-doc{background:#fff;color:var(--ink);border:1px solid var(--line);gap:8px;justify-content:flex-start}
+.ui-doc b{font:700 var(--fs-s)/1.4 var(--head)}
+.dl{display:flex;gap:8px;align-items:center;font-size:var(--fs-xs)}
+.dl .mph{width:56px;height:40px}
+.dl .bar{flex:1;height:8px;border-radius:4px;background:var(--line)}
+
+/* 見本：言語の切り替え */
+.sample-grid{display:grid;gap:32px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 16px}
+.tabs button{font:700 var(--fs-xs)/1 var(--head);min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;transition:background .15s}
+.tabs button:hover{background:var(--brandPale)}
+.tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+.snotes p{font-size:var(--fs-xs);color:var(--ink2)}
+.sheet{background:#fff;border-radius:24px;border:1px solid var(--line);overflow:hidden;font-size:var(--fs-s);line-height:1.7;box-shadow:0 24px 48px rgba(16,32,28,.08)}
+.sheet .mock-bar{padding:16px 24px}
+.sheet .mock-bar b{font-size:var(--fs-m)}
+.sheet .mock-bar span{font-size:var(--fs-xs)}
+.sheet .mstep{padding:16px 24px;gap:16px}
+.sheet .mn{font-size:var(--fs-xs)}
+.sheet .mph{width:96px;height:72px}
+.sheet .mwarn{margin:8px 24px 24px;padding:8px 12px}
+
+/* できること：大事な2つを大きく、残りは一覧 */
+.fbig{list-style:none;display:grid;gap:16px;margin-top:32px}
+.fbig li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:24px}
+.fi{width:56px;height:56px;border-radius:50%;background:var(--accent);display:grid;place-items:center;margin-bottom:16px}
+.fbig h3{font-size:var(--fs-l);margin-bottom:8px;color:var(--accent)}
+.fbig p{color:rgba(255,255,255,.85)}
+.flist{list-style:none;display:grid;margin-top:32px;border-top:1px solid rgba(255,255,255,.18)}
+.flist li{padding:16px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.flist h3{display:flex;gap:8px;align-items:center;font-size:var(--fs-m);margin-bottom:4px}
+.flist h3 svg{flex:none}
+.flist p{color:rgba(255,255,255,.8)}
+
+/* 誰向け */
+.who-grid{display:grid;gap:32px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chips li{font:700 var(--fs-xs)/1 var(--head);padding:12px 16px;border-radius:999px;background:var(--brandPale);color:var(--brand)}
+.callout{border-top:4px solid var(--accent);background:#fff;padding:24px;border-radius:0 0 var(--r) var(--r);box-shadow:0 12px 32px rgba(16,32,28,.06)}
+.callout h3{font-size:var(--fs-l);line-height:1.5;margin-bottom:8px}
+.callout p{color:var(--ink2)}
+
+/* 料金：おすすめだけ濃い面、ほかは線だけ */
+.pricing{background:var(--paper2)}
+.plans{display:grid;gap:16px;margin-top:32px}
+.plan{border-top:2px solid var(--ink);padding:24px 0}
+.plan.featured{background:var(--ink);color:#fff;border:0;border-radius:var(--r);padding:32px 24px;box-shadow:0 24px 48px rgba(16,32,28,.18)}
+.plan h3{font-size:var(--fs-m)}
+.plan.featured h3{color:var(--accent)}
+.price{margin:8px 0 16px;font-size:var(--fs-xs);color:var(--ink2)}
+.price b{font:900 var(--fs-2xl)/1 var(--head);color:var(--ink);margin-right:4px;font-variant-numeric:tabular-nums}
+.featured .price{color:rgba(255,255,255,.8)}
+.featured .price b{color:#fff}
+.plan ul{list-style:none}
+.plan li{padding:8px 0 8px 28px;position:relative}
+.plan li::before{content:"";position:absolute;left:4px;top:15px;width:10px;height:6px;border:solid var(--brand);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg)}
+.featured li::before{border-color:var(--accent)}
+.pnotes{margin-top:24px}
+.pnotes p{font-size:var(--fs-xs);color:var(--ink2)}
+
+/* 特典：黄の帯 */
+.offer{background:var(--accent);color:var(--accentInk)}
+.offer .eyebrow{color:var(--accentInk)}
+.offer-grid{display:grid;gap:16px}
+.olist{list-style:none;display:grid;gap:16px;margin:0 0 16px}
+.olist li{display:grid;grid-template-columns:48px 1fr;gap:16px;background:rgba(255,255,255,.55);border-radius:var(--r);padding:16px}
+.onum{width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--accent);font:900 var(--fs-l)/1 var(--head);display:grid;place-items:center}
+.olist h3{font-size:var(--fs-m);line-height:1.5}
+.onote{font-size:var(--fs-xs);margin-top:8px}
+
+/* 作り手と約束 */
+.maker .body{color:var(--ink2);margin-top:8px}
+.promises{list-style:none;border-top:2px solid var(--ink)}
+.promises li{padding:24px 0;border-bottom:1px solid var(--line)}
+.pi{display:inline-block;font:700 var(--fs-xs)/1 var(--head);color:var(--brand);background:var(--brandPale);padding:8px 12px;border-radius:999px;margin-bottom:8px}
+.promises h3{font-size:var(--fs-l);margin-bottom:8px}
+.promises p{color:var(--ink2)}
+
+/* よくある質問 */
+.faq{background:var(--paper2)}
+.qa{border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:64px;padding:16px 0;font:700 var(--fs-s)/1.6 var(--head)}
+.qa summary:hover{color:var(--brand)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:var(--ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .2s}
+.qa details[open] summary::after{transform:rotate(45deg)}
+.qa details p{padding:0 0 24px;color:var(--ink2)}
+
+/* 登録 */
+.entry h2{color:#fff}
+.points{list-style:none;display:inline-grid;gap:8px;margin:16px 0 32px;text-align:left}
+.points li{padding-left:24px;position:relative;color:rgba(255,255,255,.88)}
+.points li::before{content:"";position:absolute;left:2px;top:.75em;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.entry .cta{margin:0 auto}
+.formwait{margin-top:16px;color:var(--accent);font-weight:700}
+.privacy{margin:24px auto 0;font-size:var(--fs-xs);color:rgba(255,255,255,.8);max-width:34em}
+.privacy a{color:#fff}
+
+/* フッター */
+.ft{background:#0a1513;color:rgba(255,255,255,.75);font-size:var(--fs-xs);padding:40px 0 128px}
+.ft-grid{display:grid;gap:16px}
+.ft-co{color:#fff;font-weight:700}
+.ft a{color:#fff;display:inline-block;padding:12px 0;min-height:44px}
+
+/* 下に固定のボタン（スマホ） */
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 16px;border-radius:var(--r);background:rgba(16,32,28,.96);color:#fff;box-shadow:0 12px 32px rgba(0,0,0,.25);transform:translateY(150%);transition:transform .3s}
+.sticky.show{transform:none}
+.sticky p{font-size:var(--fs-xs);line-height:1.5;flex:1}
+.sticky p span{color:rgba(255,255,255,.78)}
+.sticky a{flex:none;background:var(--accent);color:var(--accentInk);font:900 var(--fs-s)/1 var(--head);padding:0 16px;min-height:48px;display:flex;align-items:center;border-radius:12px;text-decoration:none}
+
+/* 動き：使い方と見本だけ（動きを減らす設定の人には出さない） */
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}.cta,.sticky{transition:none}}
+
+/* タブレットから：最初の画面を左右に分ける */
+@media (min-width:720px){
+  .hd{padding:24px 32px}
+  .hero{display:grid;grid-template-columns:1.05fr 1fr;min-height:min(100svh,880px)}
+  .hero-photo{order:2;height:auto}
+  .hero-photo::after{background:linear-gradient(90deg,var(--ink) 0%,rgba(16,32,28,0) 24%)}
+  .phone{right:auto;left:-48px;bottom:48px;width:208px;max-width:none;max-height:none}
+  .hero-body{order:1;display:flex;flex-direction:column;justify-content:center;padding:112px 32px 64px}
+  .hero h1{font-size:var(--fs-2xl)}
+}
+@media (min-width:900px){
+  .wrap{padding:0 48px}
+  .sec{padding:96px 0}
+  .sec.big{padding:128px 0}
+  .sec h2{font-size:var(--fs-2xl)}
+  .h-big h2{font-size:var(--fs-3xl)}
+  .hd{padding:24px 48px}
+  .sec-grid{grid-template-columns:5fr 7fr;column-gap:80px;align-items:start}
+  .sec-grid>.sec-head.h-side{position:sticky;top:48px}
+  .closing{font-size:var(--fs-2xl);padding-top:64px}
+  .steps{gap:96px;margin-top:80px}
+  .steps li{grid-template-columns:1fr 1fr;align-items:center;gap:80px}
+  .steps li:nth-child(even) .st-text{order:2}
+  .ui{min-height:320px;padding:24px}
+  .sample-grid{grid-template-columns:5fr 6fr;align-items:center;gap:80px}
+  .fbig{grid-template-columns:1fr 1fr;gap:24px;margin-top:48px}
+  .fbig li{padding:40px}
+  .flist{grid-template-columns:1fr 1fr;column-gap:64px;margin-top:48px}
+  .who-grid{grid-template-columns:6fr 5fr;gap:80px;align-items:center}
+  .plans{grid-template-columns:1fr 1.15fr 1fr;gap:40px;align-items:center;margin-top:48px}
+  .plan.featured{padding:48px 40px}
+  .offer-grid{grid-template-columns:5fr 7fr;gap:80px;align-items:start}
+  .ft-grid{grid-template-columns:1fr auto}
+  .ft{padding-bottom:40px}
+  .ft-r{text-align:right}
+  .sticky{display:none}
+}
+@media (min-width:1100px){
+  .phone{left:-96px;bottom:72px;width:256px;font-size:13px}
+  .hero h1{font-size:var(--fs-3xl)}
+  .lead{font-size:var(--fs-m)}
+  .hero-body{padding:128px 80px 80px max(48px,calc((100vw - 1296px)/2 + 48px))}
+}.nw{white-space:nowrap}</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="hd">
+  <a class="logo" href="#top"><i><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3a2a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></i>撮るだけマニュアル<small>（仮称）</small></a>
+  <a class="mini js-cta" href="#entry" data-pos="header">先行登録</a>
+</header>
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="hero-photo">
+    <picture><source media="(max-width:719px)" srcset="assets/hero-sp.jpg"><img src="assets/hero.jpg" alt="開店前のカフェで、スタッフがスマホでコーヒーマシンを撮っている様子" width="896" height="1152" fetchpriority="high"></picture>
+    <div class="phone" role="img" aria-label="手順書の画面の見本（架空の見本です）">
+      <div class="mock-lang"><em class="on">日本語</em><em>やさしい日本語</em><em>English</em><em>Tiếng Việt</em></div>
+      
+  <div class="mock-bar"><b data-k="title">開店前のコーヒーマ<span class="nw">シンの準備</span></b><span>カフェ／手順3つ／約2分で読めます</span></div>
+  <div class="mock-steps"><div class="mstep"><span class="mn">1</span><span class="mph" style="background-position:72% 52%"></span><span data-k="s0">右下の電源ボタンを押す。ランプが緑になるまで待つ</span></div><div class="mstep"><span class="mn">2</span><span class="mph" style="background-position:60% 30%"></span><span data-k="s1">水のタンクを見て、赤い線より上まで水を入れる</span></div><div class="mstep"><span class="mn">3</span><span class="mph" style="background-position:92% 70%"></span><span data-k="s2">試しに1杯いれて、味と温度を確かめる</span></div></div>
+  <div class="mwarn" data-k="warn">⚠ 注意：マシンの上の部分は熱くなります</div>
+    </div>
+  </div>
+  <div class="hero-body">
+    <div class="tags"><span>事業者の方向け</span><span>2027年春 ベータ版の予定</span></div>
+    <h1><span class="ln">スマホで撮って、</span><span class="ln">話すだけ。</span><span class="ln hl">手順書はAIが。</span></h1>
+    <p class="lead">いつもの作業を撮って、声で説明するだけ。写真つきの手順書ができあがり、やさしい日本語・英語・ベトナム語にも訳せます<span class="nw">（予定）。</span></p>
+    <a class="cta js-cta" id="heroCta" href="#entry" data-pos="hero">先行登録する<small>無料・約2分</small></a>
+    <p class="under">先行登録は無料です。申し込み・契約ではあ<span class="nw">りません。</span></p>
+    <p class="note">※ 手順書の画面は架空の見本です。写真はイメ<span class="nw">ージです。</span></p>
+  </div>
+</section>
+
+<section class="sec problems">
+  <div class="wrap sec-grid">
+    <div class="sec-head h-side"><p class="eyebrow">こんなこと、あ<span class="nw">りませんか</span></p><h2><span class="ln">新人さんが入るたびに、</span><span class="ln">同じことを一から。</span></h2></div>
+    <ul class="plist"><li><h3>教えるたびに、<span class="nw">手が止まる</span></h3><p>新人さんやアルバイトさんが入るたびに、店長やベテランが手を止めて、同じことを一から教<span class="nw">えている。</span></p></li><li><h3>手順が、あの人の<span class="nw">頭の中だけ</span></h3><p>ベテランが休んだり辞めたりすると、誰も分からなくなる作<span class="nw">業がある。</span></p></li><li><h3>伝わっているか、<span class="nw">分からない</span></h3><p>専門の言葉が多い作業の説明が、外国人スタッフにうまく伝わっているか自<span class="nw">信がない。</span></p></li><li><h3>作る時間が、取れない</h3><p>マニュアルを作ろうにも、パソコンで文書を作る時<span class="nw">間がない。</span></p></li></ul>
+  </div>
+  <div class="wrap"><p class="closing">教える時間はない。でも、人は入<span class="nw">ってくる。</span></p></div>
+</section>
+
+<section class="sec how big">
+  <div class="wrap">
+    <div class="sec-head h-big"><p class="eyebrow">使い方は3つだけ</p><h2><span class="ln">撮る。話す。</span><span class="ln">あとは AI に。</span></h2><p class="sub">アプリを入れなくても、スマホのブラウザで使える<span class="nw">予定です。</span></p></div>
+    <ol class="steps"><li class="rv"><div class="st-text"><span class="stn">01</span><h3>撮る</h3><p>手順ごとに、スマホで写真を撮ります。いつもの作業をしながらで大<span class="nw">丈夫です。</span></p></div><div class="ui ui-cam"><span class="ui-ph" style="background-position:72% 52%"></span><span class="shutter"></span><span class="ui-cap">手順 1 を撮影</span></div></li><li class="rv"><div class="st-text"><span class="stn">02</span><h3>話す</h3><p>「ここを押して、ランプが緑になったら次へ」と、教えるときと同じように声で説<span class="nw">明します。</span></p></div><div class="ui ui-voice"><span class="wave"><i style="height:30%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:95%"></i><i style="height:60%"></i><i style="height:35%"></i><i style="height:70%"></i><i style="height:100%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:40%"></i><i style="height:85%"></i><i style="height:55%"></i><i style="height:30%"></i><i style="height:65%"></i><i style="height:45%"></i><i style="height:25%"></i></span><span class="ui-cap">「ランプが緑になったら次へ」</span></div></li><li class="rv"><div class="st-text"><span class="stn">03</span><h3>AI が手順書に</h3><p>写真と声から、手順と注意点をまとめた手順書ができます。人が確かめて、直してから公<span class="nw">開します。</span></p></div><div class="ui ui-doc"><b>開店前のコーヒーマ<span class="nw">シンの準備</span></b><span class="dl"><span class="mn">1</span><span class="mph" style="background-position:72% 52%"></span><span class="bar"></span></span><span class="dl"><span class="mn">2</span><span class="mph" style="background-position:60% 30%"></span><span class="bar"></span></span><span class="dl"><span class="mn">3</span><span class="mph" style="background-position:92% 70%"></span><span class="bar"></span></span><span class="ui-cap ok">人が確かめて公開</span></div></li></ol>
+  </div>
+</section>
+
+<section class="sec sample">
+  <div class="wrap sample-grid">
+    <div><div class="sec-head h-plain"><p class="eyebrow">できあがりの見本</p><h2><span class="ln">読む人が、</span><span class="ln">言葉を選べる。</span></h2><p class="sub">同じ手順書を、やさしい日本語・英語・ベトナム語で（予定）。下のボタンで切り替え<span class="nw">られます。</span></p></div>
+      <div class="tabs" role="tablist" aria-label="言語を選ぶ"><button role="tab" aria-selected="true" data-lang="ja">日本語</button><button role="tab" aria-selected="false" data-lang="easy">やさしい日本語</button><button role="tab" aria-selected="false" data-lang="en">English</button><button role="tab" aria-selected="false" data-lang="vi">Tiếng Việt</button></div>
+      <div class="snotes"><p>※ 架空の見本です。実在のお店のものではあ<span class="nw">りません。</span></p><p>※ 英語・ベトナム語・やさしい日本語は、機械による訳<span class="nw">の例です。</span></p></div>
+    </div>
+    <div class="sheet rv" id="sheet" aria-live="polite">
+  <div class="mock-bar"><b data-k="title">開店前のコーヒーマ<span class="nw">シンの準備</span></b><span>カフェ／手順3つ／約2分で読めます</span></div>
+  <div class="mock-steps"><div class="mstep"><span class="mn">1</span><span class="mph" style="background-position:72% 52%"></span><span data-k="s0">右下の電源ボタンを押す。ランプが緑になるまで待つ</span></div><div class="mstep"><span class="mn">2</span><span class="mph" style="background-position:60% 30%"></span><span data-k="s1">水のタンクを見て、赤い線より上まで水を入れる</span></div><div class="mstep"><span class="mn">3</span><span class="mph" style="background-position:92% 70%"></span><span data-k="s2">試しに1杯いれて、味と温度を確かめる</span></div></div>
+  <div class="mwarn" data-k="warn">⚠ 注意：マシンの上の部分は熱くなります</div></div>
+  </div>
+  <script type="application/json" id="langs">[{"id":"ja","label":"日本語","title":"開店前のコーヒーマシンの準備","steps":["右下の電源ボタンを押す。ランプが緑になるまで待つ","水のタンクを見て、赤い線より上まで水を入れる","試しに1杯いれて、味と温度を確かめる"],"warn":"注意：マシンの上の部分は熱くなります"},{"id":"easy","label":"やさしい日本語","title":"みせを あける まえの コーヒーマシンの じゅんび","steps":["みぎしたの でんげんボタンを おします。ランプが みどりに なるまで まちます","みずの タンクを みます。あかい せんより うえまで みずを いれます","ためしに 1ぱい いれます。あじと あつさを たしかめます"],"warn":"ちゅうい：マシンの うえは あつく なります"},{"id":"en","label":"English","title":"Preparing the coffee machine before opening","steps":["Press the power button at the lower right. Wait until the lamp turns green.","Check the water tank and fill it above the red line.","Make one test cup and check the taste and temperature."],"warn":"Caution: The top of the machine gets hot."},{"id":"vi","label":"Tiếng Việt","title":"Chuẩn bị máy pha cà phê trước giờ mở cửa","steps":["Nhấn nút nguồn ở góc dưới bên phải. Chờ đến khi đèn chuyển sang màu xanh lá.","Kiểm tra bình nước, đổ nước cao hơn vạch đỏ.","Pha thử 1 tách, kiểm tra vị và nhiệt độ."],"warn":"Chú ý: Phần trên của máy sẽ nóng."}]</script>
+</section>
+
+<section class="sec features dark">
+  <div class="wrap">
+    <div class="sec-head h-plain"><p class="eyebrow">できること（予定）</p><h2><span class="ln">作ったあとも、</span><span class="ln">現場で使える形に。</span></h2><p class="sub">ベータ版でお使いいただく予定の機能です。お客さまの声を聞いて変えることが<span class="nw">あります。</span></p></div>
+    <ul class="fbig"><li><span class="fi"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3a2a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c0 4 3 7 6 8M11 5c0 4-3 7-7 8"/><path d="M13 21l4-9 4 9M14.5 18h5"/></svg></span><h3>3つの言語に訳す</h3><p>やさしい日本語・英語・ベトナム語。読む人が、画面で言語を<span class="nw">選べます。</span></p></li><li><span class="fi"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#3a2a00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3"/></svg></span><h3>QR コードで配る</h3><p>現場に QR を貼っておけば、スタッフは自分のスマホで見<span class="nw">られます。</span></p></li></ul>
+    <ul class="flist"><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffc533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h9l5 5v15H6z"/><path d="M15 2v5h5M9 13h6M9 17h6"/></svg><span>貼れる PDF</span></h3><p>A4 の PDF にして、機械の横やバックヤードに<span class="nw">貼れます。</span></p></li><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffc533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg><span>読んだかが分かる</span></h3><p>スタッフが「読みました」を押すと、誰が読んだか一覧で分<span class="nw">かります。</span></p></li><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffc533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg><span>写真に印を描く</span></h3><p>押すボタンに丸や矢印を描いて、迷わない<span class="nw">手順書に。</span></p></li><li><h3><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffc533" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span>写り込みのお知らせ</span></h3><p>人の顔や書類が写っていそうな写真に印を付けます。消すかどうかは、お客さまが<span class="nw">決めます。</span></p></li></ul>
+  </div>
+</section>
+
+<section class="sec who">
+  <div class="wrap who-grid">
+    <div><div class="sec-head h-plain"><p class="eyebrow">こんな職場に</p><h2><span class="ln">手を動かす仕事の、</span><span class="ln">5〜30人の職場へ。</span></h2></div>
+      <ul class="chips"><li>飲食</li><li>介護・福祉</li><li>清掃・ビルメ<span class="nw">ンテナンス</span></li><li>工場・製造</li><li>小売</li><li>美容</li></ul>
+    </div>
+    <div>
+      <div class="callout"><h3>外国人スタッフを雇っている・これから雇<span class="nw">う会社にも</span></h3><p>2027年4月から、技能実習は「育成就労」に変わります。言葉の壁があっても伝わる手順書を、写真と3つの言語で用意できるよう<span class="nw">にします。</span></p></div>
+      <p class="small">※ 医療行為の手順には使わないで<span class="nw">ください。</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec pricing">
+  <div class="wrap">
+    <div class="sec-head h-plain"><p class="eyebrow">料金（予定・税別）</p><h2><span class="ln">小さな店・事業所でも、</span><span class="ln">続けやすい料金に。</span></h2><p class="sub">正式に始めるときの予定の<span class="nw">料金です。</span></p></div>
+    <div class="plans"><div class="plan"><h3>無料</h3><p class="price"><b>0</b>円／月</p><ul><li>手順書3つまで</li><li>日本語のみ</li><li>見る人5人まで</li></ul></div><div class="plan featured"><h3>スタンダード</h3><p class="price"><b>4,980</b>円／月（税別）</p><ul><li>手順書の数は無制限</li><li>見る人10人まで</li><li>3つの言語に訳す</li><li>PDF・読ん<span class="nw">だかの確認</span></li></ul></div><div class="plan"><h3>プラス</h3><p class="price"><b>9,800</b>円／月（税別）</p><ul><li>スタンダードのすべて</li><li>見る人30人まで</li><li>10の言語に訳す</li><li>読んだ記録の書き出し・ロ<span class="nw">ゴを入れる</span></li></ul></div></div>
+    <div class="pnotes"><p>※ 正式に始めるときの予定の料金です。いまはまだ販売して<span class="nw">いません。</span></p><p>※ 料金・機能は変わることがあります。決まったら、先行登録の方にメールでお知ら<span class="nw">せします。</span></p></div>
+  </div>
+</section>
+
+<section class="sec offer">
+  <div class="wrap offer-grid">
+    <div class="sec-head h-plain"><p class="eyebrow">先行登録の方へ</p><h2><span class="ln">いちばん先に、</span><span class="ln">ご案内します。</span></h2></div>
+    <div>
+      <ol class="olist"><li><span class="onum">1</span><div><h3>ベータ版を3か月無<span class="nw">料でお試し</span></h3><p>2027年春の<span class="nw">予定です。</span></p></div></li><li><span class="onum">2</span><div><h3>正式な料金とお申し込みの条件を、いちばん先<span class="nw">にお知らせ</span></h3><p>先行登録の方向けのお申し込みの条件も、あわせてお知ら<span class="nw">せします。</span></p></div></li></ol>
+      <p class="onote">※ ベータ版の参加の枠には限りがあります（5〜10社の予定）。先行登録の方が多いときは、業種や人数のかたよりがないように選ばせていた<span class="nw">だきます。</span></p><p class="onote">※ 先行登録は無料です。申し込みや契約ではあ<span class="nw">りません。</span></p>
+      <a class="cta cta-dark js-cta" href="#entry" data-pos="offer">先行登録する<small>無料・約2分</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec maker">
+  <div class="wrap sec-grid">
+    <div class="sec-head h-side"><p class="eyebrow">作っているのは</p><h2><span class="ln">滋賀の小さな会社が、</span><span class="ln">現場の声を聞きながら。</span></h2><p class="body">撮るだけマニュアル（仮称）は、滋賀県草津市の株式会社FLCアドバンスが作っています。ベータ版は、先行登録の方の声を聞きながら形にして<span class="nw">いきます。</span></p></div>
+    <ol class="promises"><li><span class="pi">約束 1</span><h3>AI の文は、人が確<span class="nw">かめてから</span></h3><p>AI の文と訳は間違うことがあります。公開の前に、お客さまが確かめて直せる作りにします。安全にかかわる指示は、必ず人が確かめて<span class="nw">ください。</span></p></li><li><span class="pi">約束 2</span><h3>写真と声の扱いを、先<span class="nw">にお知らせ</span></h3><p>保存の場所・AI での扱い・保存の期間は、ベータ版のご案内のときに、利用規約とプライバシーポリシーでお知ら<span class="nw">せします。</span></p></li><li><span class="pi">約束 3</span><h3>ご案内は、いつでも止<span class="nw">められます</span></h3><p>ご案内のメールへの返信か、お問い合わせ先へのご連絡で止め<span class="nw">られます。</span></p></li></ol>
+  </div>
+</section>
+
+<section class="sec faq">
+  <div class="wrap sec-grid">
+    <div class="sec-head h-side"><p class="eyebrow">よくある質問</p><h2><span class="ln">気になること</span></h2></div>
+    <div class="qa"><details><summary><span>先行登録すると、お金はかかりますか？</span></summary><p>かかりません。ご案内を受け取るための登録で、申し込み・契約ではありません。事業者の方向けの<span class="nw">登録です。</span></p></details><details><summary><span>パソコンがなくても使えますか？</span></summary><p>スマホだけで、撮る・話す・直す・配るまでできるようにする<span class="nw">予定です。</span></p></details><details><summary><span>AI の文や訳は、そのまま使って大丈夫ですか？</span></summary><p>AI の文と訳は間違うことがあります。公開の前にお客さまに確かめていただく作りにします。安全にかかわる指示は、必ず人が確かめてください。訳は機械によ<span class="nw">る訳です。</span></p></details><details><summary><span>写真に人やお客さまが写ってしまったら？</span></summary><p>人が写っていそうな写真に印を付けてお知らせする予定です。消すか使うかは、お客さまが決め<span class="nw">られます。</span></p></details><details><summary><span>撮った写真や声は、どこに保存されますか？</span></summary><p>ベータ版のご案内のときに、保存の場所・AI での扱い・保存の期間を、利用規約とプライバシーポリシーでお知ら<span class="nw">せします。</span></p></details><details><summary><span>どんな業種で使えますか？</span></summary><p>飲食・介護・清掃・工場・小売・美容など、手を動かす作業のある職場を考えています。医療行為の手順には使わないで<span class="nw">ください。</span></p></details><details><summary><span>登録をやめたいときは？</span></summary><p>ご案内のメールへの返信か、お問い合わせ先へのご連絡で、ご案内を<span class="nw">止めます。</span></p></details></div>
+  </div>
+</section>
+
+<section class="sec entry dark big" id="entry">
+  <div class="wrap narrow center">
+    <div class="sec-head h-big"><p class="eyebrow">先行登録（無料）</p><h2><span class="ln">ベータ版のご案内を</span><span class="ln">受け取る</span></h2><p class="sub">かんたんな質問に答えていただくフォームです（<span class="nw">約2分）。</span></p></div>
+    <ul class="points"><li>業種・働いている人数・今の<span class="nw">教え方など</span></li><li>ご連絡先は、メールアドレスだけで登<span class="nw">録できます</span></li></ul>
+    <a class="cta js-cta js-form" href="#entry" data-pos="entry" target="_blank" rel="noopener">登録フォームを開く<small>Google フォーム</small></a>
+    <p class="formwait" id="formWait" hidden>登録フォームは、ただいま準<span class="nw">備中です。</span></p>
+    <p class="privacy">ご記入いただいた情報は、<a href="https://flc-advance.com/privacy-policy/" target="_blank" rel="noopener">プライバシーポリシー</a>に従い、このサービスのご案内と、サービスづくりのための集計にだけ<span class="nw">使います。</span></p>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-grid">
+    <div><p class="ft-co">株式会社FLCアドバンス</p><p>〒525-0072 滋賀県草津市笠山3丁目17-43</p><p>お問い合わせ：<a href="mailto:info@flc-advance.com">info@flc-advance.com</a></p></div>
+    <div class="ft-r"><p><a href="https://flc-advance.com/" target="_blank" rel="noopener">会社のサイト</a>　<a href="https://flc-advance.com/privacy-policy/" target="_blank" rel="noopener">プライバシーポリシー</a></p><p>「撮るだけマニュアル」は仮の名前です。</p></div>
+  </div>
+</footer>
+<div class="sticky" id="sticky" role="region" aria-label="先行登録">
+  <p><b>ベータ版のご案内を受け取る</b><br><span>無料・約2分・事業者の方向け</span></p>
+  <a class="js-cta" href="#entry" data-pos="sticky">先行登録</a>
+</div>
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var CFG={"FORM_URL":"","FROM_ENTRY":"","GA_ID":"","CTA_EVENT":"lp_entry_click","FROM_DEFAULT":"direct"};
+  // どこから来たか（?from=）。英数字と - _ だけ、20文字まで
+  var p=new URLSearchParams(location.search).get('from')||'';
+  var from=/^[a-z0-9_-]{1,20}$/i.test(p)?p.toLowerCase():CFG.FROM_DEFAULT;
+  var formUrl='';
+  if(CFG.FORM_URL){formUrl=CFG.FORM_URL+(CFG.FORM_URL.indexOf('?')<0?'?':'&')+'usp=pp_url'+(CFG.FROM_ENTRY?'&'+CFG.FROM_ENTRY+'='+encodeURIComponent(from):'');}
+  document.querySelectorAll('.js-form').forEach(function(a){ if(formUrl){a.href=formUrl;} else {a.removeAttribute('target');a.addEventListener('click',function(e){e.preventDefault();document.getElementById('formWait').hidden=false;});} });
+  document.querySelectorAll('.js-cta').forEach(function(a){a.addEventListener('click',function(){ if(window.gtag){gtag('event',CFG.CTA_EVENT,{from:from,position:a.dataset.pos||''});} });});
+  // 下に固定のボタン：最初のボタンが上に消えたら出す。登録のセクションとフッターでは隠す
+  var st=document.getElementById('sticky'),hc=document.getElementById('heroCta'),en=document.getElementById('entry');
+  // スクロールの量で決める（速く動かしても取りこぼさない）
+  var tick=false;function upd(){tick=false;var vh=window.innerHeight;var past=hc.getBoundingClientRect().bottom<0;var atEntry=en.getBoundingClientRect().top<vh*0.9;st.classList.toggle('show',past&&!atEntry);}
+  window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd);}},{passive:true});window.addEventListener('resize',upd);upd();
+  // 下から出てくる動き（使い方と見本だけ）
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  // 見本の言語の切り替え
+  var L=JSON.parse(document.getElementById('langs').textContent),sheet=document.getElementById('sheet');
+  document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+    var d=L.filter(function(x){return x.id===b.dataset.lang;})[0];
+    document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false');});
+    sheet.querySelector('[data-k=title]').textContent=d.title;
+    d.steps.forEach(function(s,i){sheet.querySelector('[data-k=s'+i+']').textContent=s;});
+    sheet.querySelector('[data-k=warn]').textContent='⚠ '+d.warn;
+    sheet.lang=d.id==='en'?'en':d.id==='vi'?'vi':'ja';
+  });});
+})();</script>
+</body>
+</html>
